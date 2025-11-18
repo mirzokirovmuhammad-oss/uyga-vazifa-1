@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 140vh;
+    border: 2px solid black;
+    margin-top: 50px;
+    margin: auto;
+    background-image: url(./image\ 1\ \(1\).svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-top: 50px;
+}
+
+.bir {
+    display: flex;
+    gap: 90px;
+    align-items: center;
+}
+
+button {
+    background-color: #009FF5B5;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 600px;
+    color: white;
+}
+
+.ota {
+    color: white;
+    text-align: center;
+    width: 640px;
+    height: 100px;
+    border-radius: 50px;
+    background-color: #FFC611;
+    margin: auto;
+    margin-top: 200px;
+    padding-top: 25px;
+    color: black;
+    border: 10px solid #5A5555;
+    text-shadow: -5px 5px 5px blue;
+}
+
+.ota1 {
+    color: white;
+    padding-bottom: 40px;
+    background-color: #1F1F1F;
+    box-shadow: -5px 5px 30px white;
+}
+
+.ota2 {
+    color: white;
+    padding-bottom: 40px;
+    background-color: #1F1F1F;
+    box-shadow: -5px 5px 30px white;
+}
+
+.ota3 {
+    color: white;
+    padding-bottom: 40px;
+    background-color: #1F1F1F;
+    box-shadow: -5px 5px 30px white;
+}
+
+h3 {
+    text-align: center;
+    padding-top: 20px;
+    text-shadow: -5px 5px 5px yellow;
+}
+
+.card-content {
+    display: flex;
+    justify-content: space-around;
+}
+main{
+    background-color: black;
+}
+.yuz{
+    color: #5A5555;
+    text-align: center;
+    text-shadow: -5px 5px 5px white;
+}
+
+.box2 {
+    margin-top: 183px;
+    
+}
+
+.box10 {
+    text-shadow: none;
+    color: white;
+    margin-top: 183px;
+}
+
+.ota5 {
+    display: flex;
+    gap: 87px;
+    margin-left: 50px;
+}
+
+.box11 {
+    text-shadow: none;
+    color: white;
+    width: 250px;
+    height: 60px;
+    border: 2px solid black;
+    margin-top: 104px;
+    box-shadow: -5px 5px  10px white;
+    display: flex;
+    padding-top: 14px;
+    padding-left: 70px;
+    margin-left: 70px;
+    background-color: #535353;
+
+}
+
+.ota6 {
+    margin-left: 50px;
+    display: flex;
+    gap: 87px;
+    padding-top: 70px;
+}
+
+.box12 {
+    margin-top: 1px;
+    color: white;
+}
+
+.box13 {
+    width: 250px;
+    height: 60px;
+    display: flex;
+    padding-top: 14px;
+    padding-left: 70px;
+    background-color: #FFC611;
+    box-shadow: -5px 5px  5px white ;
+    margin-top: 100px;
+    margin-left: 15px;
+    
+}
+.otaa{
+    gap: 100px;
+}
+.box15{
+    width: 101px;
+    height: 55px;
+}
+.ota8{
+    display: flex;
+}
+.ota9{
+    display: flex;
+    background-color: #FFC611;
+    height: 100px;
+    gap: 1200px;
+    align-items: center;
+}
+.ota8{
+    gap: 20px;
+    width: 60px;
+}
+.ota7{
+    padding-left: 20px;
+}
